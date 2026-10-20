@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Minidump reader (community crash-analysis tool)
 
 Minimal dependency-free Python reader for the Windows minidumps Helldivers 2

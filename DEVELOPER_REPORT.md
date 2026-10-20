@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Developer Report — HD2 crash on NVIDIA (GPU system-memory OOM) under Proton
 
 > Copy-paste ready for Arrowhead support (https://arrowhead.zendesk.com) or the

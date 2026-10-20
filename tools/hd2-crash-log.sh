@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 # hd2-crash-log.sh — crash logger for Helldivers 2.
 #
 # Usage:

@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Helldivers 2 — Bug Fixes & Troubleshooting Guide
 
 Community-compiled fixes, workarounds, and known issues for Helldivers 2. Not affiliated with Arrowhead Game Studios. All game content is property of Arrowhead.
